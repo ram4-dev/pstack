@@ -35,5 +35,5 @@ jobs:
       - name: Test pstack skill scripts
         run: node --disable-warning=ExperimentalWarning --test pstack/skills/*/scripts/test/*.test.ts
 
-      - name: Test rstack issue factory
-        run: node --test rstack/factory/test/*.test.mjs
+      - name: Test rstack issue factory and review gate
+        run: node --test rstack/factory/test/*.test.mjs rstack/hooks/test/*.test.mjs

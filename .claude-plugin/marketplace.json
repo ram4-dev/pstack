@@ -18,7 +18,7 @@
     {
       "name": "rstack",
       "source": "./rstack",
-      "description": "Flujo de issues de ram4-dev encima de pstack: dimensionar y partir en issues, research y diseño estilo HumanLayer, y un worker por etapas con subagentes."
+      "description": "Flujo de issues de ram4-dev encima de pstack: dimensionar y partir en issues, y un worker que corre el flujo de pstack con un review adversarial obligatorio."
     }
   ]
 }
