@@ -9,6 +9,7 @@ on:
       - "schemas/**"
       - "pstack/**"
       - "harness/**"
+      - "rstack/**"
       - "scripts/**"
       - ".github/workflows/validate-plugins.yml"
 
@@ -33,3 +34,6 @@ jobs:
 
       - name: Test pstack skill scripts
         run: node --disable-warning=ExperimentalWarning --test pstack/skills/*/scripts/test/*.test.ts
+
+      - name: Test rstack issue factory
+        run: node --test rstack/factory/test/
