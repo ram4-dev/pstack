@@ -36,4 +36,4 @@ jobs:
         run: node --disable-warning=ExperimentalWarning --test pstack/skills/*/scripts/test/*.test.ts
 
       - name: Test rstack issue factory
-        run: node --test rstack/factory/test/
+        run: node --test rstack/factory/test/*.test.mjs
